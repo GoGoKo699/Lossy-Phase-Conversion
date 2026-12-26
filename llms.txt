@@ -1,0 +1,28 @@
+# Lossy Phase Conversion
+
+> Can a noisy phase gate be stored as pure qubits and used on new data? Yes, at the reversible rate η/(1−η) clocks per use for a unit-gap qubit at fixed survival η. The full phase circle and the whole output batch matter.
+
+## Start here
+
+- [Overview](README.md) gives the physical story and survival examples.
+- [Learning bridge](learning/README.md) works through two probes with one erasure.
+- [Study map](learning/MILESTONES.md) connects 30 questions to Watrous and the proofs.
+- [Scientific guide](science/README.md) gives the order of the arguments.
+
+## Trace a claim
+
+- [Model](science/model.md) specifies a fixed finite charge alphabet, unit difference gcd, partial survival, noiseless ancillary storage and parallel uses.
+- [Programming](science/programming.md) constructs one phase-independent isometry for all data. Check the worst-column bound for entangled inputs.
+- [Extraction](science/extraction.md) derives the posterior law and global phase pilot. A near-optimal pair alone may miss residues.
+- [Limits](science/limits.md) rules out better rates by clock distinguishability and derives channel exchange.
+- [Memory](science/memory.md) prices only storage across the delay given an unrestricted classical record.
+- [Fixed count](science/fixed-count.md) treats uniform loss subsets with both populations diverging. The reverse simulation includes random flags.
+- [Resources](science/resources.md) distinguishes rates from implementation cost and explains the three-level example.
+
+## Check the evidence
+
+- [Verification](verification/README.md) documents the deterministic commands, expected results and conditional nature of the numerical examples.
+- [Python verifier](verification/check_conversion.py) compares Kraus matrices and tests weight recovery.
+- [Related work](references/RELATED_WORK.md) distinguishes quantum Fisher information, exact heralded retrieval and clock compression from full channel conversion.
+- [Bibliography](references/references.bib) lists research and educational sources.
+- [Sampling and memory checks](verification/check_limits.py) test the fixed-budget normalization and a finite dimension obstruction.
