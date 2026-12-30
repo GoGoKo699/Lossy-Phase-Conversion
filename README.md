@@ -45,6 +45,14 @@ python3 verification/check_limits.py
 
 The [finite checks](verification/README.md) compare the processor with direct channel matrices and test clock recovery on specified loss branches. The general rates follow from the analytical proofs.
 
+## Exact phase slots after loss
+
+With N flagged calls of survival 1/2 and ⌊√N⌋ later adaptive slots, the minimum absolute weight tends to √e, even with coherent storage.
+
+A Dicke weight tag resolves loss counts without giving the receiver erased strings. See also [Quantum-Phase-Programming-Cost](https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost). The highest harmonic tests signed simulation and the offset grid restores the lower modes.
+
+[Result and argument](science/signed-loss.md)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
