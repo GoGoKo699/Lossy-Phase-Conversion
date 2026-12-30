@@ -26,3 +26,6 @@
 - [Related work](references/RELATED_WORK.md) distinguishes quantum Fisher information, exact heralded retrieval and clock compression from full channel conversion.
 - [Bibliography](references/references.bib) lists research and educational sources.
 - [Sampling and memory checks](verification/check_limits.py) test the fixed-budget normalization and a finite dimension obstruction.
+
+Exact phase slots after loss — science/signed-loss.md
+With N flagged calls of survival 1/2 and ⌊√N⌋ later adaptive slots, the minimum absolute weight tends to √e, even with coherent storage.

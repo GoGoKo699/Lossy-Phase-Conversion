@@ -46,3 +46,9 @@ In each branch the survivor still has a relative phase. Measuring its excitation
 **The limit needs a test.** Choose two phases whose difference shrinks as the inverse square root of the number of calls. Their clock overlaps have a nontrivial limit. If a converter could beat either rate, combining it with the other direction would make these states easier to distinguish by ordinary processing. M24–M30 take this test through device conversion, memory and correlated losses.
 
 [Project overview](../README.md) · [Milestone map](MILESTONES.md)
+
+## Exact phase slots after loss
+
+Use [John Watrous, *The Theory of Quantum Information* (2018)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), §§2.2–2.3 alongside the existing milestones. Subtract the surviving count from a coherent weight tag. For two weights separated by h, calculate the overlap of the two loss-count laws before averaging over flags.
+
+[Work through the argument](../science/signed-loss.md).
